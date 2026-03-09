@@ -1,0 +1,24 @@
+mongodb:
+  url: "mongodb://127.0.0.1:27017"
+  database: "exampleDb"
+
+apiPort: 9898
+grpcPort: 9090
+
+smpp:
+  enabled: false
+  host: 127.0.0.1
+  port: 2775
+  systemId: smppclient
+  password: password
+  sender: HACOM
+  systemType: ""
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus,metrics
+  endpoint:
+    health:
+      show-details: always

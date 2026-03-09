@@ -1,0 +1,29 @@
+version: "3.9"
+
+services:
+  mongo:
+    image: mongo:7
+    container_name: ms-pedidos-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  ms-pedidos:
+    build: .
+    container_name: ms-pedidos-app
+    restart: unless-stopped
+    depends_on:
+      - mongo
+    ports:
+      - "9898:9898"
+      - "9090:9090"
+    environment:
+      mongodb.url: mongodb://mongo:27017
+      mongodb.database: exampleDb
+      apiPort: 9898
+      grpcPort: 9090
+
+volumes:
+  mongo_data:

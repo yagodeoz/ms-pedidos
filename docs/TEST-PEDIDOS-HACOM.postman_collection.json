@@ -1,0 +1,42 @@
+{
+  "info": {
+    "_postman_id": "79e22648-6f3e-4ee3-b9cd-63e4c4414e0d",
+    "name": "TEST-PEDIDOS-HACOM",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "9767289"
+  },
+  "item": [
+    {
+      "name": "ESTADO DE PEDIDO",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "CONTAR PEDIDOS",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "SALUD",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "PROMETEUS",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
